@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dedal - Uniformes y Vestuarios</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="bg-shape shape-pink"></div>
+    <div class="bg-shape shape-mint"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jXLaA18EGWW_6RLGLHRDzgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="Dedal Logo" class="logo-img">
+                <span>DEDAL</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content fade-in">
+            <h1>Viste con <span>Estilo</span> y <span>Comodidad</span></h1>
+            <p>Uniformes escolares y vestuarios de la más alta calidad en San Pancho, Aguascalientes.</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">Ver Productos</a>
+                <a href="https://www.facebook.com/people/Uniformes-y-Vestuarios-DEDAL/100063743731282/" target="_blank"
+                    class="btn btn-secondary glass"><i class="fab fa-facebook"></i> Síguenos</a>
+            </div>
+            <div class="google-rating fade-in delay-2"
+                style="margin-top: 1.5rem; display: flex; align-items: center; gap: 0.5rem; color: var(--clr-gray); font-weight: 600;">
+                <i class="fab fa-google" style="color: #4285F4; font-size: 1.2rem;"></i>
+                <span>5.01 opinión en Google</span>
+                <div style="color: #FBBC05; font-size: 1rem;">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image fade-in delay-1">
+            <div class="glass-card image-placeholder">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jXLaA18EGWW_6RLGLHRDzgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="Dedal Tienda">
+            </div>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section id="productos" class="section products">
+        <h2 class="section-title fade-in">Nuestros <span>Productos</span></h2>
+        <div class="cards-container">
+            <!-- Card 1 -->
+            <div class="glass-card product-card fade-in">
+                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Uniformes Escolares</h3>
+                <p>Kits completos, suéteres, faldas, pantalones y pans deportivos para todas las escuelas de la región.
+                </p>
+            </div>
+            <!-- Card 2 -->
+            <div class="glass-card product-card fade-in delay-1">
+                <div class="card-icon"><i class="fas fa-tshirt"></i></div>
+                <h3>Vestuarios Especiales</h3>
+                <p>Diseños a medida para festivales, bailables, eventos cívicos y deportivos. Creatividad sin límites.
+                </p>
+            </div>
+            <!-- Card 3 -->
+            <div class="glass-card product-card fade-in delay-2">
+                <div class="card-icon"><i class="fas fa-socks"></i></div>
+                <h3>Accesorios</h3>
+                <p>Calcetas, moños, corbatas, cinturones y todo lo necesario para complementar tu uniforme ideal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="section about">
+        <div class="about-container glass fade-in">
+            <div class="about-text">
+                <h2>¿Quiénes <span>Somos</span>?</h2>
+                <p>En <strong>DEDAL Uniformes y Vestuarios</strong>, nos enorgullece ser la opción número uno en San
+                    Francisco de los Romo (San Pancho), Aguascalientes.</p>
+                <p>Con años de experiencia, ofrecemos confección de excelencia, usando materiales duraderos y cómodos
+                    para el día a día escolar. Nuestro compromiso es brindar la mejor atención, asegurando que cada
+                    prenda refleje calidad y estilo.</p>
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle"></i> Calidad Premium</li>
+                    <li><i class="fas fa-check-circle"></i> Hecho a Medida</li>
+                    <li><i class="fas fa-check-circle"></i> Tradición Hidrocálida</li>
+                </ul>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item glass-card">
+                    <i class="fas fa-users stat-icon"></i>
+                    <h3 class="counter" data-target="1000">0</h3>
+                    <p>Clientes Felices</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <i class="fas fa-school stat-icon"></i>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Escuelas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section contact">
+        <h2 class="section-title fade-in">Contáctanos</h2>
+        <div class="contact-wrapper">
+            <div class="glass-card contact-info fade-in">
+                <h3>Información</h3>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Ubicación</h4>
+                        <p>Benito Juárez Sur 302, Lirios<br>20305 San Francisco de los Romo, Ags.</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt" style="background: var(--clr-mint-dark);"></i>
+                    <div>
+                        <h4>Teléfono</h4>
+                        <p><a href="tel:4492908172"
+                                style="color: var(--clr-gray); font-weight: 600; transition: var(--transition);">449 290
+                                8172</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Horario</h4>
+                        <p>Lunes - Viernes: 10:00 AM - 8:00 PM</p>
+                        <p>Sábado: Cerrado</p>
+                        <p>Domingo: 11:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fab fa-facebook messenger-icon"></i>
+                    <div>
+                        <h4>Redes Sociales</h4>
+                        <a href="https://www.facebook.com/people/Uniformes-y-Vestuarios-DEDAL/100063743731282/"
+                            target="_blank" class="social-link">Visítanos en Facebook</a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="glass-card contact-form fade-in delay-1" id="contactForm">
+                <h3>Envíanos un mensaje</h3>
+                <div class="input-group">
+                    <input type="text" id="nombre" required placeholder="Tu Nombre">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder="Tu Correo Electrónico">
+                </div>
+                <div class="input-group">
+                    <textarea id="mensaje" rows="4" required placeholder="¿En qué te podemos ayudar?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Enviar Mensaje <i
+                        class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jXLaA18EGWW_6RLGLHRDzgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="Dedal Logo Pequeño" class="footer-img">
+                <span>DEDAL</span>
+            </div>
+            <p>&copy; 2026 Uniformes y Vestuarios DEDAL. Todos los derechos reservados.</p>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/people/Uniformes-y-Vestuarios-DEDAL/100063743731282/"
+                    target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
