@@ -1,0 +1,166 @@
+/* Admin Dashboard Exclusive Styles */
+.admin-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.admin-container {
+    width: 100%;
+    max-width: 800px;
+    z-index: 10;
+}
+
+.auth-card {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.auth-card h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.auth-card p {
+    color: var(--clr-gray);
+    margin-bottom: 2rem;
+}
+
+.error-msg {
+    color: #ff4d4d !important;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    margin-bottom: 0 !important;
+    min-height: 20px;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.dashboard-card {
+    padding: 2.5rem;
+    width: 100%;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 1rem;
+}
+
+.dashboard-header h2 {
+    font-size: 2rem;
+}
+
+.messages-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-height: 600px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+/* Scrollbar styling */
+.messages-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.messages-container::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+.messages-container::-webkit-scrollbar-thumb {
+    background: var(--clr-pink-main);
+    border-radius: 10px;
+}
+
+.message-card {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    padding: 1.5rem;
+    border-left: 5px solid var(--clr-mint-dark);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s;
+}
+
+.message-card:hover {
+    transform: translateX(5px);
+}
+
+.msg-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.msg-header h4 {
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--clr-dark);
+}
+
+.msg-header h4 i {
+    color: var(--clr-pink-neon);
+}
+
+.msg-date {
+    font-size: 0.85rem;
+    color: var(--clr-gray);
+    font-weight: 600;
+}
+
+.msg-email {
+    display: inline-block;
+    font-size: 0.95rem;
+    color: var(--clr-gray);
+    margin-bottom: 1rem;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.msg-email:hover {
+    color: var(--clr-pink-neon);
+}
+
+.msg-email i {
+    color: var(--clr-mint-dark);
+    margin-right: 5px;
+}
+
+.msg-body {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 1rem;
+    border-radius: 10px;
+    color: var(--clr-dark);
+    line-height: 1.5;
+}
+
+.loading-spinner,
+.no-messages {
+    text-align: center;
+    padding: 3rem;
+    color: var(--clr-gray);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.no-messages i {
+    display: block;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--clr-pink-main);
+}

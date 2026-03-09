@@ -60,6 +60,35 @@ app.post('/api/contact', (req, res) => {
     }
 });
 
+// Admin route
+app.get('/admin', (req, res) => {
+    res.sendFile(path.join(__dirname, 'admin.html'));
+});
+
+// Admin API to fetch messages
+app.get('/api/messages', (req, res) => {
+    // Simple password check (MVP version)
+    const password = req.headers['authorization'];
+
+    // The password will be "DedalAdmin2026"
+    if (password !== 'DedalAdmin2026') {
+        return res.status(401).json({ success: false, error: 'No autorizado' });
+    }
+
+    try {
+        const data = fs.readFileSync(DB_FILE, 'utf8');
+        const messages = JSON.parse(data);
+
+        // Sort messages newest first
+        messages.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+        res.status(200).json({ success: true, messages });
+    } catch (error) {
+        console.error('Error leyendo mensajes:', error);
+        res.status(500).json({ success: false, error: 'Error interno del servidor' });
+    }
+});
+
 // Start server
 app.listen(PORT, () => {
     console.log(`Servidor de Dedal Uniformes corriendo en http://localhost:${PORT}`);

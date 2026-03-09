@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dedal - Panel de Administración</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="admin-body">
+    <div class="bg-shape shape-pink"></div>
+    <div class="bg-shape shape-mint"></div>
+
+    <div class="admin-container">
+        <div class="glass-card auth-card" id="authCard">
+            <h2>Acceso al <span>Panel</span></h2>
+            <p>Ingresa la contraseña para ver los mensajes.</p>
+            <div class="input-group">
+                <input type="password" id="adminPassword" placeholder="Contraseña secreta">
+            </div>
+            <button class="btn btn-primary w-100" id="loginBtn">Acceder</button>
+            <p id="errorMsg" class="error-msg"></p>
+        </div>
+
+        <div class="glass-card dashboard-card hidden" id="dashboardCard">
+            <div class="dashboard-header">
+                <h2>Mensajes <span>Recibidos</span></h2>
+                <button class="btn btn-secondary glass" id="logoutBtn"><i class="fas fa-sign-out-alt"></i>
+                    Salir</button>
+            </div>
+
+            <div class="messages-container" id="messagesContainer">
+                <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i> Cargando mensajes...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
